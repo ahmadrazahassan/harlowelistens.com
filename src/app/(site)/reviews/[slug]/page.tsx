@@ -355,7 +355,7 @@ export default async function ReviewPage({
           verdict: platform.verdict,
           published: platform.published,
           modified: platform.updated,
-          authorName: author?.name ?? 'Ahmad Raza Hassan',
+          authorName: author?.name ?? 'Kinza Shahzad',
         })}
       />
       <JsonLd data={faqJsonLd(platform.faq)} />

@@ -177,7 +177,7 @@ export default async function PostPage({
           path: `/blog/${post.slug}`,
           published: post.published,
           modified: post.updated,
-          authorName: author?.name ?? 'Ahmad Raza Hassan',
+          authorName: author?.name ?? 'Kinza Shahzad',
           authorSlug: post.author,
           image: post.hero,
         })}

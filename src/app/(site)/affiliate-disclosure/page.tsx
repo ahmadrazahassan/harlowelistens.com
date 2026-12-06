@@ -36,7 +36,7 @@ export default function AffiliateDisclosurePage() {
       <h2>Who publishes this site</h2>
       <p>
         Harlowe Listens is published by {brand.legalName}, based in {addressLine}, and written and
-        edited by Ahmad Raza Hassan. You can reach him at{' '}
+        edited by Kinza Shahzad. You can reach Kinza at{' '}
         <a href={`mailto:${brand.email.editorial}`}>{brand.email.editorial}</a>.
       </p>
 

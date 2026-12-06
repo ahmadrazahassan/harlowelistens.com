@@ -78,7 +78,7 @@ treats these as factual claims. Each one below is on the site now.
 - **Address:** New York, NY, with no street. Add your real street and postal
   code in `src/config/brand.ts`, or change the city if you are not in New
   York. Most applications ask for a full postal address.
-- **Author location:** the bio in `content/authors/ahmad-raza-hassan.md` and
+- **Author location:** the bio in `content/authors/kinza-shahzad.md` and
   the About page say the writer is based in New York.
 - **Testing claims:** the home page, `/how-we-review`, and
   `/affiliate-disclosure` say every membership was bought at full price on
@@ -135,7 +135,7 @@ automatically, and an Amazon network adds Amazon's required sentence.
   Supply `GoogleSans-Regular.woff2`, `-Medium.woff2`, and `-Bold.woff2` in
   `src/assets/fonts/` and follow the comment in that file. Never load Google
   Sans from a CDN mirror.
-- **A headshot.** Set `avatar` in `content/authors/ahmad-raza-hassan.md` with a
+- **A headshot.** Set `avatar` in `content/authors/kinza-shahzad.md` with a
   real photo. It makes the masthead verifiable.
 - **Social profiles.** Once you create a LinkedIn page, set
   `brand.social.linkedin` in `src/config/brand.ts`; the footer link and

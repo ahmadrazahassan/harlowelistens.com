@@ -223,7 +223,7 @@ Product screenshots and author photographs are never generated. See
 
 ## Content
 
-49,100 words across 28 pieces, all bylined to Ahmad Raza Hassan and all written
+49,100 words across 28 pieces, all bylined to Kinza Shahzad and all written
 for this site.
 
 | Collection | Pieces | Rendered words per page |
