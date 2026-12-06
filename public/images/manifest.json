@@ -1,0 +1,715 @@
+[
+  {
+    "id": "H-01",
+    "title": "Headphones, three quarter",
+    "src": "/images/hero/hero-01.avif",
+    "alt": "Matte charcoal headphones with a coiled cable on a pale grey background.",
+    "width": 1200,
+    "height": 1500,
+    "bytes": 26559,
+    "webp": "/images/hero/hero-01.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ]
+  },
+  {
+    "id": "H-02",
+    "title": "Phone, face down, single lime object",
+    "src": "/images/hero/hero-02.avif",
+    "alt": "A graphite phone lying face down with one lime rectangle across its lower corner.",
+    "width": 1200,
+    "height": 1500,
+    "bytes": 11238,
+    "webp": "/images/hero/hero-02.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ]
+  },
+  {
+    "id": "H-03",
+    "title": "Stacked paperbacks, spines blank",
+    "src": "/images/hero/hero-03.avif",
+    "alt": "Four blank paperbacks stacked in shades of grey and off white.",
+    "width": 1200,
+    "height": 1500,
+    "bytes": 14629,
+    "webp": "/images/hero/hero-03.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ]
+  },
+  {
+    "id": "H-04",
+    "title": "Wired earbuds, coiled",
+    "src": "/images/hero/hero-04.avif",
+    "alt": "Two dark wired earbuds at the centre of a carefully coiled fabric cable.",
+    "width": 1200,
+    "height": 1500,
+    "bytes": 38476,
+    "webp": "/images/hero/hero-04.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ]
+  },
+  {
+    "id": "H-05",
+    "title": "Cassette, historical note",
+    "src": "/images/hero/hero-05.avif",
+    "alt": "A translucent smoke grey cassette with visible reels and no printed label.",
+    "width": 1200,
+    "height": 1500,
+    "bytes": 24339,
+    "webp": "/images/hero/hero-05.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ]
+  },
+  {
+    "id": "B-01",
+    "title": "How audiobook credits actually work",
+    "src": "/images/blog/audiobook-credits.avif",
+    "alt": "Twelve blank metal tokens in three rows, with the third token in the middle row coloured lime.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 19404,
+    "webp": "/images/blog/audiobook-credits.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/audiobook-credits-thumb.avif",
+    "heroAndThumbnailBytes": 23431
+  },
+  {
+    "id": "B-02",
+    "title": "Is an audiobook subscription worth it in 2026",
+    "src": "/images/blog/audiobook-subscription-worth-it.avif",
+    "alt": "A blank paper receipt with a naturally curled end.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 4960,
+    "webp": "/images/blog/audiobook-subscription-worth-it.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/audiobook-subscription-worth-it-thumb.avif",
+    "heroAndThumbnailBytes": 5908
+  },
+  {
+    "id": "B-03",
+    "title": "What happens to your audiobooks when you cancel",
+    "src": "/images/blog/audiobooks-after-cancellation.avif",
+    "alt": "An open, empty headphone storage case with the lid on the left.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 65042,
+    "webp": "/images/blog/audiobooks-after-cancellation.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/audiobooks-after-cancellation-thumb.avif",
+    "heroAndThumbnailBytes": 68883
+  },
+  {
+    "id": "B-04",
+    "title": "How to listen to audiobooks free with a US library card",
+    "src": "/images/blog/free-audiobooks-library-card.avif",
+    "alt": "A charcoal library catalogue drawer filled with blank index cards.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 17810,
+    "webp": "/images/blog/free-audiobooks-library-card.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/free-audiobooks-library-card-thumb.avif",
+    "heroAndThumbnailBytes": 20665
+  },
+  {
+    "id": "B-05",
+    "title": "Audiobook prices compared",
+    "src": "/images/blog/audiobook-prices-compared.avif",
+    "alt": "Nine blank price tags arranged in three rows, with one lime tag at the centre.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 7283,
+    "webp": "/images/blog/audiobook-prices-compared.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/audiobook-prices-compared-thumb.avif",
+    "heroAndThumbnailBytes": 9085
+  },
+  {
+    "id": "B-06",
+    "title": "Audiobook ownership and DRM",
+    "src": "/images/blog/audiobook-ownership-drm.avif",
+    "alt": "A blank hardback book tightly enclosed in transparent shrink wrap.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 24882,
+    "webp": "/images/blog/audiobook-ownership-drm.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/audiobook-ownership-drm-thumb.avif",
+    "heroAndThumbnailBytes": 27603
+  },
+  {
+    "id": "B-07",
+    "title": "How we judge narration quality",
+    "src": "/images/blog/narration-quality.avif",
+    "alt": "An unbranded charcoal studio microphone held in a suspension shock mount.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 35349,
+    "webp": "/images/blog/narration-quality.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/narration-quality-thumb.avif",
+    "heroAndThumbnailBytes": 39584
+  },
+  {
+    "id": "B-08",
+    "title": "The best audiobook apps for offline listening and the car",
+    "src": "/images/blog/offline-listening-car.avif",
+    "alt": "A generic phone with its screen hidden on a charcoal dashboard vent mount.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 21179,
+    "webp": "/images/blog/offline-listening-car.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/offline-listening-car-thumb.avif",
+    "heroAndThumbnailBytes": 25209
+  },
+  {
+    "id": "B-09",
+    "title": "Listening speed, comprehension, and finding your pace",
+    "src": "/images/blog/listening-speed-comprehension.avif",
+    "alt": "A charcoal metronome with a blank scale and its pendulum angled to the right.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 25601,
+    "webp": "/images/blog/listening-speed-comprehension.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/listening-speed-comprehension-thumb.avif",
+    "heroAndThumbnailBytes": 27816
+  },
+  {
+    "id": "B-10",
+    "title": "How Harlowe Listens scores audiobook platforms",
+    "src": "/images/blog/harlowe-scoring.avif",
+    "alt": "Four unmarked measuring tools with one lime grip on the dividers.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 21052,
+    "webp": "/images/blog/harlowe-scoring.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ],
+    "thumbnail": "/images/blog/harlowe-scoring-thumb.avif",
+    "heroAndThumbnailBytes": 23949
+  },
+  {
+    "id": "E-01",
+    "title": "About page, the test bench",
+    "src": "/images/about/test-bench.avif",
+    "alt": "Six different pairs of headphones aligned in a horizontal row for comparison.",
+    "width": 2400,
+    "height": 1030,
+    "bytes": 30089,
+    "webp": "/images/about/test-bench.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ]
+  },
+  {
+    "id": "E-02",
+    "title": "Comparison hub",
+    "src": "/images/compare/hub.avif",
+    "alt": "Two matching charcoal headphone sets photographed from above with equal spacing.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 29297,
+    "webp": "/images/compare/hub.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ]
+  },
+  {
+    "id": "E-03",
+    "title": "Alternatives hub",
+    "src": "/images/alternatives/hub.avif",
+    "alt": "Seven pairs of wired earbuds arranged in an arc, with the third pair from the left coloured lime.",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 22322,
+    "webp": "/images/alternatives/hub.webp",
+    "widths": [
+      400,
+      800,
+      1200,
+      1920
+    ],
+    "cornerSamples": [
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ],
+      [
+        241,
+        241,
+        241
+      ]
+    ]
+  },
+  {
+    "id": "S-01",
+    "title": "Paper grain tile",
+    "src": "/images/system/grain.png",
+    "alt": "",
+    "width": 512,
+    "height": 512,
+    "bytes": 106365
+  }
+]

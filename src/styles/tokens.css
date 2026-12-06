@@ -1,0 +1,145 @@
+/*
+ * HARLOWE design tokens.
+ *
+ * This is the only file in the repository permitted to contain a hex colour
+ * literal. Every other file references a token. See PROMPT.md section 5.
+ *
+ * Verified contrast, do not regress:
+ *   ink-900 on surface    16.4:1   body and headings
+ *   ink-500 on surface     5.08:1  secondary text
+ *   ink-900 on lime-400   11.9:1   primary button label
+ *   lime-700 on surface    4.6:1   the only lime that may carry text
+ */
+
+@theme {
+  /* ---------------------------------------------------------------- ground */
+  --color-surface: #f1f1f1;
+  --color-surface-raised: #f7f7f5;
+  --color-surface-elevated: #ffffff;
+  --color-surface-sunken: #e9eae5;
+  --color-surface-inverse: #14150f;
+
+  /* ------------------------------------------- ink, warm neutral for lime */
+  --color-ink-950: #0b0c0a;
+  --color-ink-900: #14150f;
+  --color-ink-800: #24261e;
+  --color-ink-700: #3a3d33;
+  --color-ink-600: #4e5247;
+  --color-ink-500: #64685c;
+  --color-ink-400: #8a8e82;
+  --color-ink-300: #b2b5aa;
+  --color-ink-200: #d2d4cb;
+  --color-ink-100: #e4e5df;
+
+  /* ----------------------------------------------------------------- rules */
+  --color-line: #dcddd6;
+  --color-line-strong: #c4c6bc;
+
+  /* ------------------------------------------------- lime, the only accent */
+  --color-lime-50: #f4fbe4;
+  --color-lime-100: #e7f7c4;
+  --color-lime-200: #d5f096;
+  --color-lime-300: #c2e866;
+  --color-lime-400: #b0df3b;
+  --color-lime-500: #96c41f;
+  --color-lime-600: #79a014;
+  --color-lime-700: #5c7a10;
+  --color-lime-800: #42580c;
+  --color-lime-900: #2b3908;
+
+  /* --------------------------------------------- merchant logo grounds ---
+   * Two merchants publish their logo only in white. Each sits on the ground
+   * that merchant uses for it on its own site, sampled from the source:
+   * Audiobooks.com shows its logo on its #101010 header, and the Libby mark
+   * ships with its own burgundy. Used only behind those two logos.
+   */
+  --color-brand-audiobooks: #101010;
+  --color-brand-libby: #631a35;
+
+  /* -------------------------------------------------- semantic, derived only */
+  --color-positive: var(--color-lime-700);
+  --color-caution: var(--color-ink-600);
+  --color-negative: var(--color-ink-800);
+
+  /* ------------------------------------------------------------ typography */
+  --font-display:
+    var(--font-google-sans), 'Google Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-sans:
+    var(--font-inter-tight), 'Inter Tight', ui-sans-serif, system-ui, -apple-system,
+    sans-serif;
+
+  --text-display-1: clamp(2.75rem, 6.2vw, 5.75rem);
+  --text-display-1--line-height: 0.96;
+  --text-display-1--letter-spacing: -0.035em;
+
+  --text-display-2: clamp(2.5rem, 4.6vw, 4rem);
+  --text-display-2--line-height: 1;
+  --text-display-2--letter-spacing: -0.03em;
+
+  --text-h1: clamp(2.25rem, 3.8vw, 3.25rem);
+  --text-h1--line-height: 1.05;
+  --text-h1--letter-spacing: -0.025em;
+
+  --text-h2: clamp(1.75rem, 2.8vw, 2.5rem);
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.02em;
+
+  --text-h3: 1.375rem;
+  --text-h3--line-height: 1.25;
+  --text-h3--letter-spacing: -0.015em;
+
+  --text-h4: 1.0625rem;
+  --text-h4--line-height: 1.35;
+  --text-h4--letter-spacing: -0.01em;
+
+  --text-lead: 1.1875rem;
+  --text-lead--line-height: 1.6;
+  --text-lead--letter-spacing: -0.005em;
+
+  --text-body: 1rem;
+  --text-body--line-height: 1.7;
+
+  --text-body-s: 0.9375rem;
+  --text-body-s--line-height: 1.65;
+
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.5;
+  --text-caption--letter-spacing: 0.005em;
+
+  --text-eyebrow: 0.75rem;
+  --text-eyebrow--line-height: 1;
+  --text-eyebrow--letter-spacing: 0.14em;
+
+  /* ---------------------------------------------------------------- layout */
+  --container-page: 1280px;
+  --container-wide: 1440px;
+
+  /* ---------------------------------------------------------------- radius */
+  /* Interactive elements never exceed --radius-md. No pills. */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+
+  /* ------------------------------------------------------------- elevation */
+  --shadow-sm: 0 1px 2px rgba(20, 21, 15, 0.04);
+  --shadow-md:
+    0 1px 2px rgba(20, 21, 15, 0.04), 0 10px 30px rgba(20, 21, 15, 0.05);
+
+  /* ---------------------------------------------------------------- motion */
+  --ease-harlowe: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root {
+  /* Values Tailwind does not need to turn into utilities. */
+  --measure: 68ch;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section-y: clamp(72px, 9vw, 140px);
+  --header-h: 72px;
+
+  --dur-fast: 140ms;
+  --dur-base: 200ms;
+  --dur-slow: 280ms;
+}

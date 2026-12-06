@@ -1,0 +1,68 @@
+{
+  "note": "Official merchant assets, used nominatively to identify the services reviewed. Rendered as single colour masks. Trademarks remain the property of their owners.",
+  "marks": [
+    {
+      "slug": "audible",
+      "file": "audible.svg",
+      "scale": 1,
+      "name": "Audible",
+      "source": "https://m.media-amazon.com/images/G/01/audibleweb/arya/navigation/audible_logo._V517446980_.svg",
+      "asset": "/brand/platforms/audible.svg",
+      "ratio": 2.5926
+    },
+    {
+      "slug": "audiobooks-com",
+      "file": "audiobooks-com.png",
+      "scale": 1,
+      "name": "Audiobooks.com",
+      "source": "https://images.audiobooks.com/header-logos/AS_Logo_White.png",
+      "asset": "/brand/platforms/audiobooks-com.png",
+      "ratio": 4.1085
+    },
+    {
+      "slug": "libby",
+      "file": "libby.svg",
+      "scale": 1,
+      "name": "Libby",
+      "source": "https://images.contentstack.io/v3/assets/bltdc257b82c00b9f1b/blt4f75235cbf4fc01b/68485c934fb470338083cc5f/LibbyLogo.svg",
+      "asset": "/brand/platforms/libby.svg",
+      "ratio": 2.8468
+    },
+    {
+      "slug": "libro-fm",
+      "file": "libro-fm.svg",
+      "scale": 1,
+      "name": "Libro.fm",
+      "source": "https://cdn.libro.fm/assets/website-images/logo-libro-2021.svg",
+      "asset": "/brand/platforms/libro-fm.svg",
+      "ratio": 4.6978
+    },
+    {
+      "slug": "everand",
+      "file": "everand.svg",
+      "scale": 0.9,
+      "name": "Everand",
+      "source": "https://assets.production.scribd.com/mfe-landing-pages/_next/static/media/everand_logo_wordmark.svg",
+      "asset": "/brand/platforms/everand.svg",
+      "ratio": 4.9698
+    },
+    {
+      "slug": "spotify",
+      "file": "spotify.png",
+      "scale": 1,
+      "name": "Spotify",
+      "source": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Full_Logo_RGB_Black.png",
+      "asset": "/brand/platforms/spotify.png",
+      "ratio": 3.6556
+    },
+    {
+      "slug": "kobo",
+      "file": "kobo.svg",
+      "scale": 0.95,
+      "name": "Kobo",
+      "source": "https://static.kobo.com/1.0.1.6154/Images/logos/rakuten-kobo-landscape.svg",
+      "asset": "/brand/platforms/kobo.svg",
+      "ratio": 5.3711
+    }
+  ]
+}
